@@ -187,17 +187,21 @@ const publications = [
     url: aclPaperUrl,
   },
   {
-    title: 'InterveneDR: An Auditable Concept Bottleneck Framework for Diabetic Retinopathy Grading',
-    authors: [authorName],
-    status: 'In preparation',
+    title: 'Auditable Diabetic Retinopathy Grading via Lesion-Burden Concept Bottlenecks: The InterveneDR Framework',
+    authors: [authorName, 'Mohammad Tanvir', 'Jas Raj Subba', 'Tanate Chaichana', 'Khandaker D Islam'],
+    venue: 'Image and Vision Computing',
+    status: 'Manuscript under review',
   },
   {
-    title: 'Medical Image Segmentation with Limited Annotations',
-    status: 'Ongoing research',
+    title: 'Parameter Efficiency and Adversarial Robustness of Compact Networks for Panoramic Tooth Segmentation',
+    authors: [authorName,  'Muntaha Rabby', 'Tasnimul Hassan Rahat', 'M. Mashukuzzaman Zim', 'Dibyo Fabian Dofadar'],
+    venue: 'Biomedical Signal Processing and Control',
+    status: 'Manuscript under review',
   },
   {
-    title: 'Lightweight Tooth Segmentation in Panoramic Dental X-rays',
-    status: 'In preparation',
+    title: 'Which single image should you label? Selection and reliability estimation for one-shot medical image segmentation with a video foundation model',
+    authors: [authorName, 'Pushpita', 'Sajid Ahmed'],
+    status: 'In preparation ',
   },
 ]
 
