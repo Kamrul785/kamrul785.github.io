@@ -1,7 +1,7 @@
 import { Fragment, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import portrait from '../portrait.jpg'
 
-const resumeUrl = 'https://drive.google.com/file/d/19P_Y5OD0f_ZDU1dp0E1HqBH2BA7zLD7z/view?usp=sharing'
+const resumeUrl = 'https://drive.google.com/file/d/16lx50nyGO6KYwQCFqyT0mmuAf_O4Mlhg/view?usp=sharing'
 const emailAddress = 'kamrulkhan526785@gmail.com'
 const githubUrl = 'https://github.com/Kamrul785'
 const copyrightYear = new Date().getFullYear()
